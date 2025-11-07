@@ -1,0 +1,155 @@
+/* ========= Base ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  background-color: #f5f5dc; /* cream */
+  color: #2e2e2e;
+}
+
+/* ========= Sidebar ========= */
+.sidebar {
+  width: 250px;
+  background-color: #1b5e20; /* green */
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  animation: slideIn 0.8s ease forwards;
+}
+
+.logo {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+.logo span {
+  color: #a5d6a7; /* light green accent */
+}
+
+.nav a {
+  display: block;
+  color: #e8f5e9;
+  text-decoration: none;
+  margin: 1rem 0;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.nav a:hover {
+  background-color: #66bb6a;
+  transform: translateX(5px);
+}
+.nav a.active {
+  background-color: #388e3c;
+}
+
+/* ========= Main Content ========= */
+.main-content {
+  margin-left: 250px;
+  padding: 2rem 3rem;
+  flex: 1;
+  animation: fadeInUp 1s ease;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: #4b4b4b;
+  margin-bottom: 2rem;
+}
+
+/* ========= Product Form Section ========= */
+.product-form-section {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 700px;
+  margin: 0 auto;
+  animation: fadeIn 0.6s ease;
+}
+
+.product-form-section h3 {
+  color: #1b5e20;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.product-form-section label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #2e2e2e;
+}
+
+.product-form-section input,
+.product-form-section textarea,
+.product-form-section select {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.product-form-section input:focus,
+.product-form-section textarea:focus,
+.product-form-section select:focus {
+  border-color: #66bb6a;
+}
+
+.product-form-section textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* ========= Button ========= */
+.submit-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #388e3c;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #2e7d32;
+  transform: translateY(-3px);
+}
+
+/* ========= Animations ========= */
+@keyframes slideIn {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

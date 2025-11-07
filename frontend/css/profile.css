@@ -1,0 +1,212 @@
+/* ========= Base ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  background-color: #f5f5dc;
+  color: #2e2e2e;
+}
+
+/* ========= Sidebar ========= */
+.sidebar {
+  width: 250px;
+  background-color: #1b5e20;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  animation: slideIn 0.8s ease forwards;
+}
+
+.logo {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+.logo span {
+  color: #a5d6a7;
+}
+
+.nav a {
+  display: block;
+  color: #e8f5e9;
+  text-decoration: none;
+  margin: 1rem 0;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+.nav a:hover {
+  background-color: #66bb6a;
+  color: #fff;
+  transform: translateX(5px);
+}
+.nav a.active {
+  background-color: #388e3c;
+  color: #fff;
+}
+
+/* ========= Main Content ========= */
+.main-content {
+  margin-left: 250px;
+  padding: 2rem 3rem;
+  flex: 1;
+  animation: fadeInUp 1s ease;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: #4b4b4b;
+  margin-bottom: 2rem;
+}
+
+/* ========= Profile Section ========= */
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 600px;
+}
+
+.profile-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1.8rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: all 0.4s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.profile-card h2 {
+  color: #1b5e20;
+  margin-bottom: 0.5rem;
+}
+
+.profile-card p {
+  color: #444;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.reputation {
+  margin-top: 1rem;
+  background-color: #e8f5e9;
+  padding: 0.8rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+/* ========= Buttons ========= */
+.edit-btn, .save-btn, .cancel-btn {
+  display: inline-block;
+  margin-top: 1.2rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.edit-btn {
+  background-color: #388e3c;
+  color: #fff;
+}
+.edit-btn:hover {
+  background-color: #2e7d32;
+}
+
+.save-btn {
+  background-color: #4caf50;
+  color: white;
+}
+.save-btn:hover {
+  background-color: #388e3c;
+}
+
+.cancel-btn {
+  background-color: #c62828;
+  color: white;
+  margin-left: 1rem;
+}
+.cancel-btn:hover {
+  background-color: #b71c1c;
+}
+
+/* ========= Edit Form ========= */
+.edit-form {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1.8rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  animation: fadeIn 0.6s ease;
+}
+
+.edit-form h3 {
+  color: #1b5e20;
+  margin-bottom: 1rem;
+}
+
+.edit-form label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #2e2e2e;
+}
+
+.edit-form input {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.edit-form input:focus {
+  border-color: #66bb6a;
+}
+
+/* ========= Utility ========= */
+.hidden {
+  display: none;
+}
+
+/* ========= Animations ========= */
+@keyframes slideIn {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

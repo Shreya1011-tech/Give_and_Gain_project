@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Give and Gain</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">Give<span>Gain</span></h2>
+      <nav class="nav">
+        <a href="index.html">🏠 Home</a>
+        <a href="add_product.html">➕ Add Product</a>
+        <a href="view_products.html">📦 View Products</a>
+        <a href="dashboard.html" class="active">📊 Dashboard</a>
+        <a href="profile.html">👤 Profile</a>
+        <a href="login.html">🚪 Logout</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="header">
+        <h1>Welcome Back!</h1>
+        <p>Here’s your community activity summary and credit performance.</p>
+      </header>
+
+      <!-- Credit Score Summary -->
+      <section class="stats">
+        <div class="stat-card">
+          <h2>Total Credits</h2>
+          <p id="creditScore">0</p>
+        </div>
+        <div class="stat-card">
+          <h2>Products Listed</h2>
+          <p id="listedCount">0</p>
+        </div>
+        <div class="stat-card">
+          <h2>Exchanges Made</h2>
+          <p id="exchangeCount">0</p>
+        </div>
+      </section>
+
+      <!-- Activity Section -->
+      <section class="activity">
+        <h2>Recent Activity</h2>
+        <div class="activity-list" id="activityList">
+          <!-- Dynamic Activity Cards -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

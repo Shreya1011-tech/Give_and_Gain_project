@@ -1,0 +1,168 @@
+/* ========= Base ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  background-color: #f5f5dc;
+  color: #2e2e2e;
+}
+
+/* ========= Sidebar ========= */
+.sidebar {
+  width: 250px;
+  background-color: #1b5e20;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  animation: slideIn 0.8s ease forwards;
+}
+
+.logo {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+.logo span {
+  color: #a5d6a7;
+}
+
+.nav a {
+  display: block;
+  color: #e8f5e9;
+  text-decoration: none;
+  margin: 1rem 0;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+.nav a:hover {
+  background-color: #66bb6a;
+  color: #fff;
+  transform: translateX(5px);
+}
+.nav a.active {
+  background-color: #388e3c;
+  color: #fff;
+}
+
+/* ========= Main Content ========= */
+.main-content {
+  margin-left: 250px;
+  padding: 2rem 3rem;
+  flex: 1;
+  animation: fadeInUp 1s ease;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: #4b4b4b;
+  margin-bottom: 2rem;
+}
+
+/* ========= Stats Section ========= */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.stat-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  flex: 1 1 250px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: all 0.4s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.stat-card h2 {
+  color: #1b5e20;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+  font-size: 1.8rem;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+/* ========= Activity Section ========= */
+.activity h2 {
+  font-size: 1.5rem;
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+
+.activity-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.activity-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.activity-card h3 {
+  color: #1b5e20;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.activity-card p {
+  color: #444;
+  font-size: 0.95rem;
+}
+
+/* ========= Animations ========= */
+@keyframes slideIn {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+  }
+  .main-content {
+    margin-left: 200px;
+    padding: 1.5rem;
+  }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Products | Give and Gain</title>
+  <link rel="stylesheet" href="css/view_products.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">Give<span>Gain</span></h2>
+      <nav class="nav">
+        <a href="index.html">🏠 Home</a>
+        <a href="add_product.html">➕ Add Product</a>
+        <a href="view_products.html" class="active">📦 View Products</a>
+        <a href="dashboard.html">📊 Dashboard</a>
+        <a href="profile.html">👤 Profile</a>
+        <a href="login.html">🚪 Logout</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="header">
+        <h1>Available Products</h1>
+        <p>Browse listed products and request exchanges based on credit scores.</p>
+      </header>
+
+      <section class="product-list" id="productList">
+        <!-- Product cards will be loaded dynamically -->
+      </section>
+    </main>
+  </div>
+<!-- Exchange Modal -->
+<div id="exchangeModal" class="modal">
+  <div class="modal-content">
+    <h2>Select a product to exchange</h2>
+    <ul id="exchangeOptions"></ul>
+    <button id="closeModal">Cancel</button>
+  </div>
+</div>
+
+
+  <script src="js/view_products.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Product | Give and Gain</title>
+  <link rel="stylesheet" href="css/add_product.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2 class="logo">Give<span>Gain</span></h2>
+      <nav class="nav">
+        <a href="index.html">🏠 Home</a>
+        <a href="add_product.html" class="active">➕ Add Product</a>
+        <a href="view_products.html">📦 View Products</a>
+        <a href="dashboard.html">📊 Dashboard</a>
+        <a href="profile.html">👤 Profile</a>
+        <a href="login.html">🚪 Logout</a>
+      </nav>
+    </aside>
+
+```
+<main class="main-content">
+  <header class="header">
+    <h1>Add New Product</h1>
+    <p>Enter your product details and calculate its credit score</p>
+  </header>
+
+  <!-- Product Form -->
+  <section class="product-form-section">
+    <form id="productForm">
+      <label>Product Name</label>
+      <input type="text" id="productName" placeholder="Enter product name" required>
+
+      <label>Description</label>
+      <textarea id="productDesc" placeholder="Enter product description" required></textarea>
+
+      <label>Category</label>
+      <input type="text" id="productCategory" placeholder="Enter category">
+
+      <h3>Answer 5 Questions to Calculate Credit Score</h3>
+      
+      <label>Question 1: Is it new or gently used?</label>
+      <select id="q1">
+        <option value="20">New</option>
+        <option value="15">Gently used</option>
+        <option value="10">Used</option>
+      </select>
+
+      <label>Question 2: Is it fully functional?</label>
+      <select id="q2">
+        <option value="20">Yes</option>
+        <option value="10">Some issues</option>
+        <option value="0">Not working</option>
+      </select>
+
+      <label>Question 3: Is it clean and presentable?</label>
+      <select id="q3">
+        <option value="20">Yes</option>
+        <option value="10">Somewhat</option>
+        <option value="0">No</option>
+      </select>
+
+      <label>Question 4: How rare or valuable is it?</label>
+      <select id="q4">
+        <option value="20">High value</option>
+        <option value="15">Medium</option>
+        <option value="10">Low</option>
+      </select>
+
+      <label>Question 5: Ready to exchange immediately?</label>
+      <select id="q5">
+        <option value="20">Yes</option>
+        <option value="10">With preparation</option>
+        <option value="0">No</option>
+      </select>
+
+      <!-- Credit Score Display -->
+      <p id="creditScoreDisplay">Credit Score: 0</p>
+
+      <button type="submit" class="submit-btn">Add Product</button>
+    </form>
+  </section>
+</main>
+```
+
+  </div>
+
+  <script src="js/add_product.js"></script>
+
+</body>
+</html>
