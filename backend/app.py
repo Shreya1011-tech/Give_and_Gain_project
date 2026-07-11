@@ -1,16 +1,24 @@
+import os
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 from pymongo import MongoClient
 from werkzeug.security import generate_password_hash, check_password_hash
 from datetime import datetime
-
+from dotenv import load_dotenv
+load_dotenv()
+print("MONGO_URI:", os.environ.get("MONGO_URI"))
+import certifi
+client = MongoClient(
+    os.environ.get("MONGO_URI"),
+    tlsCAFile=certifi.where()
+)
 app = Flask(__name__)
 CORS(app)
 
 # -------------------------------
 # MongoDB connection
 # -------------------------------
-client = MongoClient("mongodb://127.0.0.1:27017/")
+
 db = client["give_and_gain"]
 users_collection = db["users"]
 products_collection = db["products"]

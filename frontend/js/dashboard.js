@@ -4,8 +4,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const exchangeCountEl = document.getElementById('exchangeCount');
   const activityListEl = document.getElementById('activityList');
 
-  const userEmail = "test@example.com"; // Replace with actual logged-in email
-
+ const userEmail = localStorage.getItem("userEmail");// Replace with actual logged-in email
+ if(userEmail==null){
+  window.location.href="login.html";
+ }
   async function loadDashboard() {
     try {
       const response = await fetch(`http://127.0.0.1:5000/dashboard?email=${userEmail}`);

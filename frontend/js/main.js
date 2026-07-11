@@ -10,7 +10,11 @@ const handleScroll = () => {
     }
   });
 };
-
 // Trigger on scroll and page load
 window.addEventListener('scroll', handleScroll);
 window.addEventListener('load', handleScroll);
+
+function logout() {
+    localStorage.removeItem("userEmail");
+    window.location.href = "login.html";
+}

@@ -2,6 +2,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const productForm = document.getElementById("productForm");
   if (!productForm) return;
 
+
+  const owner_email = localStorage.getItem("userEmail");
+  if(owner_email == null) window.location.href = "login.html";
+
   productForm.addEventListener("submit", async (e) => {
     e.preventDefault();
 
@@ -24,7 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
       desc: desc,
       category: category,
       credit: credit,
-      owner_email: "test@example.com" // change if you have logged-in user
+      owner_email: owner_email // change if you have logged-in user
     };
 
     try {

@@ -15,7 +15,8 @@ const editLocation = document.getElementById("editLocation");
 // Fetch and display user profile from backend
 async function loadProfile() {
   try {
-    const response = await fetch("http://127.0.0.1:5000/profile");
+    const userEmail=localStorage.getItem("userEmail");
+    const response = await fetch(`http://127.0.0.1:5000/profile?email=${userEmail}`);
     const data = await response.json();
 
     userName.textContent = data.name;
