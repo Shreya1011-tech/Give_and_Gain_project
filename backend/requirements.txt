@@ -1,8 +1,8 @@
 flask
 flask-cors
-pymongo
+pymongo==4.6.3
+certifi
 werkzeug
+python-dotenv
 dnspython
 gunicorn
-python-dotenv
-certifi

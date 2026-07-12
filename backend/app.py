@@ -8,9 +8,12 @@ from dotenv import load_dotenv
 load_dotenv()
 print("MONGO_URI:", os.environ.get("MONGO_URI"))
 import certifi
+
 client = MongoClient(
     os.environ.get("MONGO_URI"),
-    tlsCAFile=certifi.where()
+    tls=True,
+    tlsCAFile=certifi.where(),
+    serverSelectionTimeoutMS=30000
 )
 app = Flask(__name__)
 CORS(app)
